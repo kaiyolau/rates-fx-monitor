@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T02:43:05+00:00",
- "as_of": "2026-12-25",
+ "generated_at": "2026-12-29T04:32:18+00:00",
+ "as_of": "2026-12-28",
  "source": {
   "name": "Bank of Canada Valet API",
   "url": "https://www.bankofcanada.ca/valet",
@@ -1225,8 +1225,8 @@
  "quality_checks": [
   {
    "check_name": "Stale data",
-   "status": "pass",
-   "message": "All 8 series updated within 2 business days (latest: 2026-12-24)."
+   "status": "warn",
+   "message": "Behind schedule: AVG.INTWO (3 business days), V39079 (3 business days)."
   },
   {
    "check_name": "Missing business days",
